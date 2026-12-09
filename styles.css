@@ -2069,3 +2069,28 @@ section[id] {
     transform: none;
   }
 }
+
+/* Platform card actions & Coming Soon styling */
+.platform-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.platform-card-soon {
+  border-style: dashed;
+  border-color: rgba(233, 242, 246, 0.22);
+}
+
+.platform-badge-soon {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(233, 242, 246, 0.08);
+  border: 1px solid rgba(233, 242, 246, 0.18);
+  color: var(--foam-muted);
+}
+
+.platform-cta {
+  margin-top: auto;
+  padding-top: 26px;
+}
