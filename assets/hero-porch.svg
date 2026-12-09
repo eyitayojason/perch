@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Twilight residential front porch and driveway camera view">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071522"/>
+      <stop offset="55%" stop-color="#0F2A40"/>
+      <stop offset="100%" stop-color="#173C58"/>
+    </linearGradient>
+    <radialGradient id="sconceGlow" cx="72%" cy="38%" r="36%">
+      <stop offset="0%" stop-color="#FFE4B5" stop-opacity="0.48"/>
+      <stop offset="35%" stop-color="#F6B86C" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0B2233" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pathLight1" cx="46%" cy="76%" r="16%">
+      <stop offset="0%" stop-color="#D9F3F0" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0B2233" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pathLight2" cx="24%" cy="66%" r="14%">
+      <stop offset="0%" stop-color="#D9F3F0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0B2233" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#132F44"/>
+      <stop offset="100%" stop-color="#0B1E2E"/>
+    </linearGradient>
+    <linearGradient id="driveway" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C2031"/>
+      <stop offset="100%" stop-color="#07131E"/>
+    </linearGradient>
+    <linearGradient id="doorGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#224D6B" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0E2538" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="72%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#020910" stop-opacity="0.62"/>
+    </radialGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#E9F2F6" fill-opacity="0.025"/>
+    </pattern>
+  </defs>
+
+  <!-- Twilight sky -->
+  <rect width="960" height="540" fill="url(#sky)"/>
+
+  <!-- Subtle distant treeline & horizon -->
+  <path d="M0 245 Q80 212 165 232 T325 220 T490 238 L490 300 L0 300 Z" fill="#091B2A" opacity="0.9"/>
+  <path d="M0 268 Q110 244 215 262 T450 258 L450 315 L0 315 Z" fill="#071623"/>
+
+  <!-- Perimeter wall & modern slatted gate on left -->
+  <polygon points="0,255 390,278 390,342 0,360" fill="#0E263A"/>
+  <polygon points="0,252 390,275 390,282 0,261" fill="#1C425E"/>
+  <!-- Gate vertical slats -->
+  <g stroke="#081622" stroke-width="4" opacity="0.85">
+    <line x1="88" y1="264" x2="88" y2="352"/>
+    <line x1="108" y1="266" x2="108" y2="351"/>
+    <line x1="128" y1="267" x2="128" y2="350"/>
+    <line x1="148" y1="268" x2="148" y2="349"/>
+    <line x1="168" y1="269" x2="168" y2="348"/>
+    <line x1="188" y1="271" x2="188" y2="347"/>
+    <line x1="208" y1="272" x2="208" y2="346"/>
+    <line x1="228" y1="273" x2="228" y2="345"/>
+  </g>
+
+  <!-- Driveway & stone walkway perspective -->
+  <polygon points="0,355 470,320 960,410 960,540 0,540" fill="url(#driveway)"/>
+  <!-- Stone pavers -->
+  <g fill="#122C41" stroke="#081623" stroke-width="2" opacity="0.85">
+    <polygon points="390,355 565,375 515,412 315,386"/>
+    <polygon points="300,395 505,422 442,468 212,434"/>
+    <polygon points="195,445 430,480 355,540 90,540"/>
+  </g>
+  <!-- Lawn border -->
+  <polygon points="0,360 325,355 90,540 0,540" fill="#0A1E2A"/>
+  <path d="M0 374 Q95 366 190 385 Q245 396 290 375" fill="none" stroke="#183A4E" stroke-width="2" opacity="0.6"/>
+
+  <!-- Modern residential facade on right -->
+  <polygon points="485,80 960,24 960,455 485,355" fill="url(#wall)"/>
+  <!-- Roof eave / soffit overhang -->
+  <polygon points="438,62 960,0 960,54 485,104" fill="#071522"/>
+  <polygon points="438,62 485,104 485,84 445,48" fill="#183B54"/>
+
+  <!-- Recessed entry alcove -->
+  <polygon points="555,148 730,130 730,378 555,346" fill="#091B2A"/>
+  <!-- Architectural front door -->
+  <polygon points="585,165 696,154 696,368 585,348" fill="#143248" stroke="#1F4D6D" stroke-width="1.5"/>
+  <!-- Vertical sidelight window -->
+  <polygon points="704,153 724,151 724,372 704,369" fill="url(#doorGlass)"/>
+  <!-- Door handle -->
+  <line x1="604" y1="248" x2="604" y2="294" stroke="#7EA4BE" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Architectural exterior sconce -->
+  <rect x="748" y="182" width="16" height="44" rx="4" fill="#1E4662"/>
+  <rect x="751" y="184" width="10" height="4" rx="2" fill="#FFE8BC"/>
+  <rect x="751" y="220" width="10" height="4" rx="2" fill="#FFE8BC"/>
+
+  <!-- Warm sconce light wash & bollard path lights -->
+  <rect width="960" height="540" fill="url(#sconceGlow)"/>
+  <rect width="960" height="540" fill="url(#pathLight1)"/>
+  <rect width="960" height="540" fill="url(#pathLight2)"/>
+
+  <!-- Low bollard lights along walkway -->
+  <g>
+    <rect x="444" y="388" width="8" height="26" rx="2" fill="#1B3E57"/>
+    <rect x="445" y="390" width="6" height="4" rx="1" fill="#A9EAE2"/>
+    <rect x="234" y="346" width="6" height="20" rx="2" fill="#1B3E57"/>
+    <rect x="235" y="348" width="4" height="3" rx="1" fill="#A9EAE2"/>
+  </g>
+
+  <!-- Concrete porch step -->
+  <polygon points="485,355 960,455 960,482 465,375" fill="#1A3B53"/>
+  <polygon points="465,375 960,482 960,502 465,392" fill="#0F2638"/>
+
+  <!-- Minimalist planter by entry -->
+  <polygon points="786,338 854,352 848,426 792,414" fill="#10293B" stroke="#224E6C" stroke-width="1"/>
+  <ellipse cx="820" cy="342" rx="34" ry="8" fill="#091926"/>
+  <path d="M820 342 C805 310 788 298 782 284 M820 342 C822 304 834 282 848 268 M820 342 C832 318 855 306 868 302" fill="none" stroke="#1D4B59" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Subtle camera lens optics: scanlines + vignette -->
+  <rect width="960" height="540" fill="url(#scanlines)"/>
+  <rect width="960" height="540" fill="url(#vignette)"/>
+</svg>

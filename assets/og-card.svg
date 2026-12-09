@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="bgGlow" cx="68%" cy="28%" r="62%">
+      <stop offset="0%" stop-color="#164463"/>
+      <stop offset="55%" stop-color="#0B2233"/>
+      <stop offset="100%" stop-color="#071724"/>
+    </radialGradient>
+    <radialGradient id="signalGlow" cx="20%" cy="18%" r="40%">
+      <stop offset="0%" stop-color="#2EC4B6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0B2233" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGlow)"/>
+  <rect width="1200" height="630" fill="url(#signalGlow)"/>
+  <g transform="translate(88, 92)">
+    <g fill="none" stroke="#2EC4B6" stroke-linecap="round" stroke-linejoin="round" transform="scale(0.75)">
+      <path d="M64 26 L30 41 V66 C30 87 45 101 64 109 C83 101 98 87 98 66 V41 Z" stroke-width="7"/>
+      <path d="M75.97 56.92 A13 13 0 1 1 69.08 50.03" stroke-width="6"/>
+      <path d="M76.04 44.8 A21 21 0 0 1 81.2 49.96" stroke-width="4.5"/>
+    </g>
+    <circle cx="48" cy="46.5" r="3.2" fill="#E9F2F6"/>
+    <text x="96" y="64" font-family="Manrope, Avenir Next, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="44" letter-spacing="-1.2" fill="#E9F2F6">Perch</text>
+  </g>
+  <text x="88" y="300" font-family="Manrope, Avenir Next, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="68" letter-spacing="-2.4" fill="#E9F2F6">Threat awareness for</text>
+  <text x="88" y="378" font-family="Manrope, Avenir Next, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="68" letter-spacing="-2.4" fill="#E9F2F6">almost any camera.</text>
+  <text x="88" y="446" font-family="Manrope, Avenir Next, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="500" font-size="28" fill="#9DB6C6">100% on-device AI · 3s freshness watchdog · Keystore encryption</text>
+  <rect x="88" y="498" width="290" height="52" rx="26" fill="#2EC4B6"/>
+  <text x="233" y="532" text-anchor="middle" font-family="Manrope, Avenir Next, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="20" fill="#0B2233">On-device · Zero cloud AI</text>
+</svg>

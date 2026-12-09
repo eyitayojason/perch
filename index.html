@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perch — On-device threat awareness for almost any security camera</title>
+  <meta name="description" content="Perch runs on-device camera analysis to flag potential threats across indoor and outdoor O-KAM and RTSP cameras — with zero cloud AI uploads and honest freshness monitoring.">
+  <meta name="theme-color" content="#0B2233">
+  <link rel="canonical" href="https://eyitayojason.github.io/perch/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Perch">
+  <meta property="og:title" content="Perch — Threat awareness for almost any camera">
+  <meta property="og:description" content="On-device camera analysis for indoor and outdoor O-KAM and RTSP cameras. Zero cloud AI uploads, 3-second freshness watchdog, Keystore-encrypted credentials.">
+  <meta property="og:url" content="https://eyitayojason.github.io/perch/">
+  <meta property="og:image" content="https://eyitayojason.github.io/perch/assets/og-card.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Perch — Threat awareness for almost any camera">
+  <meta name="twitter:description" content="On-device camera analysis for indoor and outdoor O-KAM and RTSP cameras — with zero cloud AI uploads.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Glassmorphic Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-shell">
+      <a class="brand-lockup" href="#top" aria-label="Perch home">
+        <svg class="brand-mark" viewBox="0 0 128 128" width="32" height="32" aria-hidden="true">
+          <g fill="none" stroke="#2EC4B6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M64 26 L30 41 V66 C30 87 45 101 64 109 C83 101 98 87 98 66 V41 Z" stroke-width="7"/>
+            <path d="M75.97 56.92 A13 13 0 1 1 69.08 50.03" stroke-width="6"/>
+            <path d="M76.04 44.8 A21 21 0 0 1 81.2 49.96" stroke-width="4.5"/>
+          </g>
+          <circle cx="64" cy="62" r="4.2" fill="#E9F2F6"/>
+        </svg>
+        <span class="brand-name">Perch</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Capabilities</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#platforms">Android &amp; Mac</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-ghost" href="privacy/">Privacy</a>
+        <a class="btn btn-signal btn-sm" href="#get-perch">Get Perch</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#features">Capabilities</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#platforms">Android &amp; Mac</a>
+      <a href="#faq">FAQ</a>
+      <a href="privacy/">Privacy policy</a>
+      <a class="btn btn-signal" href="#get-perch">Get Perch</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-orb hero-orb-3"></div>
+        <div class="hero-spotlight" id="hero-spotlight"></div>
+        <div class="hero-grid"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            On-device AI · No cloud subscriptions
+          </div>
+          <h1>Threat awareness for almost any camera.</h1>
+          <p class="hero-lead">
+            Perch turns your Android phone or Mac into a private, local monitor for indoor and outdoor cameras. Detect lingering people and possible weapons on-device — without uploading a single frame to a hosted AI cloud.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-signal btn-lg" href="#get-perch">
+              <span>Get Perch for Android</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-outline-light btn-lg" href="#interactive-stage">Try live preview</a>
+          </div>
+          <dl class="hero-proof">
+            <div>
+              <dt>100% local</dt>
+              <dd>On-device inference</dd>
+            </div>
+            <div>
+              <dt>3s gate</dt>
+              <dd>Fresh-frame watchdog</dd>
+            </div>
+            <div>
+              <dt>Keystore</dt>
+              <dd>Encrypted credentials</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- STUDIO-LIT INTERACTIVE PRODUCT SHOWCASE -->
+        <div class="hero-stage" id="interactive-stage">
+          <div class="stage-toolbar" role="tablist" aria-label="Simulate Perch monitoring states">
+            <span class="stage-indicator" id="stage-indicator" aria-hidden="true"></span>
+            <button type="button" class="stage-tab is-active" role="tab" aria-selected="true" data-mode="armed" id="tab-armed">
+              <span class="tab-dot dot-signal" aria-hidden="true"></span>
+              Live &amp; Armed
+            </button>
+            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-mode="alert" id="tab-alert">
+              <span class="tab-dot dot-alert" aria-hidden="true"></span>
+              Threat Alert
+            </button>
+            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-mode="interrupted" id="tab-interrupted">
+              <span class="tab-dot dot-muted" aria-hidden="true"></span>
+              Stream Lost
+            </button>
+          </div>
+
+          <div class="device-composition" data-state="armed" id="device-composition">
+            <!-- Android Phone Mockup -->
+            <div class="phone-frame" id="phone-frame">
+              <div class="phone-sheen" aria-hidden="true"></div>
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <!-- Live Android Alert Toast (slides in on Threat Alert) -->
+                <div class="alert-toast" id="alert-toast" aria-hidden="true">
+                  <span class="alert-toast-dot"></span>
+                  <div>
+                    <strong>Perch · Front Porch</strong>
+                    <span>Person dwell exceeded 3.0s · Tap to review</span>
+                  </div>
+                </div>
+
+                <div class="app-bar">
+                  <div class="app-bar-left">
+                    <svg viewBox="0 0 128 128" width="20" height="20" aria-hidden="true">
+                      <g fill="none" stroke="#2EC4B6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M64 26 L30 41 V66 C30 87 45 101 64 109 C83 101 98 87 98 66 V41 Z" stroke-width="7"/>
+                        <path d="M75.97 56.92 A13 13 0 1 1 69.08 50.03" stroke-width="6"/>
+                        <path d="M76.04 44.8 A21 21 0 0 1 81.2 49.96" stroke-width="4.5"/>
+                      </g>
+                      <circle cx="64" cy="62" r="4.2" fill="#E9F2F6"/>
+                    </svg>
+                    <span>Front Porch · O-KAM 4G</span>
+                  </div>
+                  <span class="status-pill" id="phone-status-pill">ARMED</span>
+                </div>
+
+                <!-- Live Camera Viewport -->
+                <div class="camera-viewport">
+                  <img src="assets/hero-porch.svg" alt="Simulated residential front porch camera feed at twilight" width="960" height="540">
+
+                  <!-- Animated optical scan sweep -->
+                  <div class="scan-beam" aria-hidden="true"></div>
+
+                  <!-- Top HUD inside feed -->
+                  <div class="hud-top">
+                    <span class="hud-chip" id="hud-live-chip">
+                      <span class="hud-dot" aria-hidden="true"></span>
+                      <span id="hud-live-text">LIVE · 0.4s</span>
+                    </span>
+                    <span class="hud-chip hud-chip-muted" id="hud-clock">LOCAL · 24 FPS</span>
+                  </div>
+
+                  <!-- Detection Bounding Box (visible only in alert state) -->
+                  <div class="detection-box" id="detection-box" aria-hidden="true">
+                    <span class="detection-tag" id="detection-tag">PERSON · DWELL 3.2s</span>
+                    <div class="detection-corners"></div>
+                    <div class="detection-pulse"></div>
+                  </div>
+
+                  <!-- Interrupted Overlay (visible only in interrupted state) -->
+                  <div class="interrupted-overlay" id="interrupted-overlay" aria-hidden="true">
+                    <div class="interrupted-badge">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>
+                      <span>Freshness lost · 15s watchdog</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Status Card inside phone -->
+                <div class="phone-status-card">
+                  <div class="phone-status-head">
+                    <div>
+                      <span class="micro-label">Monitoring state</span>
+                      <strong id="phone-headline">Perimeter clear &amp; fresh</strong>
+                    </div>
+                    <span class="freshness-meter" id="phone-freshness">0.4s</span>
+                  </div>
+                  <p class="phone-subcopy" id="phone-subcopy">
+                    Decoded frame verified on device. Full view protected with zero cloud uploads.
+                  </p>
+                  <div class="live-wave" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                  <div class="phone-metrics">
+                    <div>
+                      <span>Person model</span>
+                      <strong id="metric-person">Healthy</strong>
+                    </div>
+                    <div>
+                      <span>Weapon model</span>
+                      <strong id="metric-weapon">Standby</strong>
+                    </div>
+                    <div>
+                      <span>Evidence</span>
+                      <strong id="metric-evidence">Local RAM</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Telemetry Dock (zero screen occlusion at all viewports) -->
+            <div class="telemetry-dock">
+              <div class="float-card float-left" aria-live="polite">
+                <span class="float-label">Inference Engine</span>
+                <strong class="float-value" id="float-engine">On-device · Active</strong>
+                <span class="float-meta" id="float-engine-meta">Person + Weapon models ready</span>
+              </div>
+              <div class="float-card float-right" aria-live="polite">
+                <span class="float-label" id="float-right-label">Color Discipline</span>
+                <strong class="float-value" id="float-right-value">Teal means safe</strong>
+                <span class="float-meta" id="float-right-meta">Amber appears only for motion or threats</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPATIBILITY MARQUEE STRIP -->
+    <section class="compat-strip" aria-label="Supported cameras and transports">
+      <div class="container compat-inner">
+        <span class="compat-label">Works with cameras you already own</span>
+        <div class="marquee-viewport">
+          <div class="marquee-track">
+            <ul class="compat-list">
+              <li>O-KAM 4G &amp; Cellular</li>
+              <li>O-KAM Wi-Fi Remote</li>
+              <li>Direct RTSP (H.264)</li>
+              <li>V380 &amp; IP Cameras</li>
+              <li>Android Foreground Service</li>
+              <li>Optional Mac Hub</li>
+            </ul>
+            <ul class="compat-list" aria-hidden="true">
+              <li>O-KAM 4G &amp; Cellular</li>
+              <li>O-KAM Wi-Fi Remote</li>
+              <li>Direct RTSP (H.264)</li>
+              <li>V380 &amp; IP Cameras</li>
+              <li>Android Foreground Service</li>
+              <li>Optional Mac Hub</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENTO CAPABILITIES SECTION -->
+    <section class="section section-light" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Built for real homes</span>
+          <h2>Calm when clear.<br>Unmistakable when it matters.</h2>
+          <p>
+            Most security apps flood you with false motion pings or lock your footage behind monthly cloud plans. Perch keeps the intelligence on your own hardware and reserves alert amber strictly for moments that need your eyes.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card 1: Wide On-Device AI -->
+          <article class="bento-card bento-wide reveal">
+            <div class="bento-copy">
+              <span class="card-tag">Privacy by architecture</span>
+              <h3>100% on-device camera analysis</h3>
+              <p>
+                Person dwell detection and optional multi-frame weapon checks run locally on your Android phone or Mac. Camera frames never leave your control for hosted AI inference, and Perch never runs facial recognition.
+              </p>
+            </div>
+            <div class="pipeline-visual" aria-label="Local processing pipeline diagram">
+              <div class="pipe-node">
+                <span class="pipe-step">01</span>
+                <strong>Camera Feed</strong>
+                <span>O-KAM / RTSP</span>
+              </div>
+              <div class="pipe-arrow" aria-hidden="true">→</div>
+              <div class="pipe-node pipe-node-accent">
+                <span class="pipe-step">02</span>
+                <strong>Local Inference</strong>
+                <span>On-device worker</span>
+              </div>
+              <div class="pipe-arrow" aria-hidden="true">→</div>
+              <div class="pipe-node">
+                <span class="pipe-step">03</span>
+                <strong>Instant Alert</strong>
+                <span>Notification + clip</span>
+              </div>
+              <div class="pipe-badge">Zero frames sent to cloud AI</div>
+            </div>
+          </article>
+
+          <!-- Card 2: Freshness Watchdog -->
+          <article class="bento-card reveal">
+            <div class="bento-copy">
+              <span class="card-tag">Deterministic reliability</span>
+              <h3>Never silently blind</h3>
+              <p>
+                Arming requires a decoded, analyzed frame under 3 seconds old. If a stream freezes or drops for 15 seconds, Perch raises a monitoring-interrupted alert and clears it once recovered.
+              </p>
+            </div>
+            <div class="watchdog-visual" aria-hidden="true">
+              <div class="wd-row">
+                <span>Freshness gate</span>
+                <strong id="wd-live-age">0.4s / 3.0s</strong>
+              </div>
+              <div class="wd-bar">
+                <span class="wd-fill" id="wd-fill"></span>
+              </div>
+              <div class="wd-row">
+                <span>Outage escalation</span>
+                <strong>15.0s sustained</strong>
+              </div>
+              <div class="wd-ticks">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Encrypted Credentials -->
+          <article class="bento-card reveal">
+            <div class="bento-copy">
+              <span class="card-tag">Android Keystore</span>
+              <h3>Secrets stay locked on your device</h3>
+              <p>
+                Saved camera credentials and RTSP URLs are encrypted with Android Keystore, excluded from cloud backups, and never attached to logs or ad requests.
+              </p>
+            </div>
+            <div class="vault-visual" aria-hidden="true">
+              <div class="vault-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2EC4B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <span>Keystore-backed AES</span>
+              </div>
+              <div class="vault-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2EC4B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>Excluded from cloud backup</span>
+              </div>
+              <div class="vault-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2EC4B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+                <span>No face recognition</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Wide Sentinel Evidence -->
+          <article class="bento-card bento-wide bento-dark reveal">
+            <div class="bento-copy">
+              <span class="card-tag card-tag-dark">Sentinel evidence</span>
+              <h3>Review the exact frames that triggered an alert</h3>
+              <p>
+                Every person or perimeter incident stays tied to the exact analyzed frame sequence — never a delayed screenshot. Inspect, zoom, and play back recent incidents locally without creating a permanent cloud archive.
+              </p>
+            </div>
+            <div class="sentinel-player" id="sentinel-player" aria-live="polite">
+              <div class="sentinel-player-head">
+                <span class="sentinel-dot" aria-hidden="true"></span>
+                <strong id="sentinel-player-title">Gate entry · Person — Frame 4 of 6</strong>
+                <span class="sentinel-player-tag" id="sentinel-player-tag">LOCAL CLIP</span>
+              </div>
+              <div class="sentinel-scrubber" aria-hidden="true">
+                <span class="sentinel-scrubber-fill" id="sentinel-scrubber-fill"></span>
+              </div>
+            </div>
+            <div class="sentinel-strip" role="group" aria-label="Sentinel incident timeline preview">
+              <button type="button" class="sentinel-item is-selected" aria-pressed="true" data-frame="0">
+                <span class="sentinel-time">21:14:08</span>
+                <strong>Gate entry · Person</strong>
+                <span class="sentinel-meta">Dwell 3.4s · 6 analyzed frames</span>
+              </button>
+              <button type="button" class="sentinel-item" aria-pressed="false" data-frame="1">
+                <span class="sentinel-time">21:02:41</span>
+                <strong>Perimeter armed</strong>
+                <span class="sentinel-meta">Freshness 0.4s · Models healthy</span>
+              </button>
+              <button type="button" class="sentinel-item" aria-pressed="false" data-frame="2">
+                <span class="sentinel-time">20:49:12</span>
+                <strong>Stream recovered</strong>
+                <span class="sentinel-meta">Auto-reconnected · Alert cleared</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section section-white" id="how-it-works">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Three minutes to armed</span>
+          <h2>Simple setup. Explicit guarantees.</h2>
+          <p>
+            No proprietary hub required. Connect your existing camera, confirm live freshness, and arm with confidence.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card reveal">
+            <span class="step-num">01</span>
+            <h3>Link any supported camera</h3>
+            <p>
+              Sign in once to discover O-KAM 4G or Wi-Fi cameras, or paste a direct local RTSP URL. Credentials are encrypted immediately on your phone.
+            </p>
+          </li>
+          <li class="step-card reveal">
+            <span class="step-num">02</span>
+            <h3>Verify fresh frames &amp; audio</h3>
+            <p>
+              Wait for <strong>Ready to arm</strong> with a current preview and healthy person model, then tap <strong>Send test alert</strong> to confirm sound and notifications.
+            </p>
+          </li>
+          <li class="step-card reveal">
+            <span class="step-num">03</span>
+            <h3>Arm &amp; stay informed</h3>
+            <p>
+              Perch watches continuously through a visible foreground service, alerting you on sustained presence, possible weapons, or prolonged feed loss.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PLATFORMS & HONESTY SECTION (DARK SHOWCASE) -->
+    <section class="section section-ink" id="platforms">
+      <div class="container">
+        <div class="section-header section-header-dark reveal">
+          <span class="section-kicker">Choose your setup</span>
+          <h2>Run standalone on Android, or pair with a Mac hub.</h2>
+          <p>
+            Use Perch directly on your phone anywhere, or dedicate a Mac at home for full-volume sirens and durable outbox alerts.
+          </p>
+        </div>
+
+        <div class="platform-grid">
+          <article class="platform-card reveal">
+            <div class="platform-head">
+              <span class="platform-badge">Mobile · Standalone</span>
+              <h3>Perch for Android</h3>
+              <p>One foreground service for O-KAM 4G, O-KAM Wi-Fi, and Media3 RTSP streams.</p>
+            </div>
+            <ul class="platform-list">
+              <li>On-device person &amp; optional weapon inference</li>
+              <li>Encrypted camera credentials via Android Keystore</li>
+              <li>Visible foreground service &amp; local notification alerts</li>
+              <li>Sentinel evidence zoom &amp; frame playback</li>
+              <li>Adaptive light, dark, and system themes</li>
+            </ul>
+          </article>
+
+          <article class="platform-card platform-card-accent reveal">
+            <div class="platform-head">
+              <span class="platform-badge">Desktop · Home Hub</span>
+              <h3>Perch for Mac</h3>
+              <p>Local monitoring station with authenticated LAN dashboard and external alert delivery.</p>
+            </div>
+            <ul class="platform-list">
+              <li>Authenticated web dashboard across your home network</li>
+              <li>90%-peak local siren + connected browser alarms</li>
+              <li>Durable SQLite outbox for Gmail &amp; Twilio WhatsApp alerts</li>
+              <li>Independent camera &amp; delivery threads — timeouts never block detection</li>
+              <li>Full-view protection with exit delay and one-tap silence</li>
+            </ul>
+          </article>
+        </div>
+
+        <aside class="honesty-callout reveal" aria-label="Safety and accuracy notice">
+          <div class="honesty-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2EC4B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          </div>
+          <div>
+            <strong>Built on honesty, not hype.</strong>
+            <p>
+              Camera estimates can be wrong, and no software can guarantee uninterrupted operation against network loss, battery limits, or hardware failure. Always run a real day/night walk-through test and review possible threats before acting.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section class="section section-light" id="faq">
+      <div class="container faq-shell">
+        <div class="section-header reveal">
+          <span class="section-kicker">Questions</span>
+          <h2>Everything you should know first.</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+              <span>Does Perch upload my camera video to the cloud?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <p>
+                No. Person and possible-weapon analysis run locally on your device. Perch does not send camera frames to a hosted AI service and does not build a permanent cloud video archive. Your camera's own network or vendor service (such as O-KAM) still handles its transport path.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+              <span>Which security cameras work with Perch?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>
+                Perch supports O-KAM 4G and Wi-Fi cameras (including remote cellular viewing) as well as standard RTSP H.264 cameras on trusted private networks. Always verify your specific camera model and stream codec during setup.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+              <span>How does Perch reduce false alarms?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>
+                Person alerts require continuous presence beyond your configured dwell threshold rather than a single stray pixel change. Optional weapon alerts require multiple spatially consistent detections across sampled frames — and if the optional weapon model is unavailable, Perch tells you clearly instead of pretending it saw zero threats.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+              <span>What happens if my camera disconnects while armed?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>
+                Perch enforces a 3-second decoded-frame freshness window. If an armed session loses fresh frames for 15 continuous seconds, Perch posts a monitoring-interrupted alert and clears it automatically once live analysis recovers.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSING CTA -->
+    <section class="cta-banner" id="get-perch">
+      <div class="container">
+        <div class="cta-card reveal">
+          <svg class="cta-mark" viewBox="0 0 128 128" width="64" height="64" aria-hidden="true">
+            <g fill="none" stroke="#2EC4B6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M64 26 L30 41 V66 C30 87 45 101 64 109 C83 101 98 87 98 66 V41 Z" stroke-width="7"/>
+              <path d="M75.97 56.92 A13 13 0 1 1 69.08 50.03" stroke-width="6"/>
+              <path d="M76.04 44.8 A21 21 0 0 1 81.2 49.96" stroke-width="4.5"/>
+            </g>
+            <circle cx="64" cy="62" r="4.2" fill="#E9F2F6"/>
+          </svg>
+          <h2>Put intelligent eyes on your cameras — without giving up your privacy.</h2>
+          <p>
+            Start monitoring with Perch on Android or set up the local Mac hub in minutes.
+          </p>
+          <div class="cta-actions">
+            <a class="btn btn-signal btn-lg" href="mailto:jasonsaliu@gmail.com?subject=Perch%20Android%20Early%20Access">Request Android Access</a>
+            <a class="btn btn-outline-light btn-lg" href="privacy/">Read Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand-lockup" href="#top" aria-label="Perch home">
+          <svg class="brand-mark" viewBox="0 0 128 128" width="28" height="28" aria-hidden="true">
+            <g fill="none" stroke="#2EC4B6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M64 26 L30 41 V66 C30 87 45 101 64 109 C83 101 98 87 98 66 V41 Z" stroke-width="7"/>
+              <path d="M75.97 56.92 A13 13 0 1 1 69.08 50.03" stroke-width="6"/>
+              <path d="M76.04 44.8 A21 21 0 0 1 81.2 49.96" stroke-width="4.5"/>
+            </g>
+            <circle cx="64" cy="62" r="4.2" fill="#0B2233"/>
+          </svg>
+          <span class="brand-name brand-name-dark">Perch</span>
+        </a>
+        <p class="footer-note">
+          Camera analysis that flags potential threats, on almost any security camera, indoors or out. Camera estimates can be wrong — review possible threats before acting.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#features">Capabilities</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#platforms">Android &amp; Mac</a>
+        <a href="privacy/">Privacy policy</a>
+        <a href="mailto:jasonsaliu@gmail.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

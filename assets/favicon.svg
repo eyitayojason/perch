@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="256" height="256">
+  <!-- Perch mark — color version for dark/navy backgrounds -->
+  <g fill="none" stroke="#2EC4B6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 26 L30 41 V66 C30 87 45 101 64 109 C83 101 98 87 98 66 V41 Z" stroke-width="7"/>
+    <path d="M75.97 56.92 A13 13 0 1 1 69.08 50.03" stroke-width="6"/>
+    <path d="M76.04 44.8 A21 21 0 0 1 81.2 49.96" stroke-width="4.5"/>
+  </g>
+  <circle cx="64" cy="62" r="4.2" fill="#E9F2F6"/>
+</svg>
